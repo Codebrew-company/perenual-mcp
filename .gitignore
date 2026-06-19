@@ -1,0 +1,16 @@
+# Secrets
+.env
+*.key
+*secret*
+*.pem
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+dist/
+*.egg-info/
+
+# IDE
+.vscode/
+.idea/
